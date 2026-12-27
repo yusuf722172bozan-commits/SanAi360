@@ -45,4 +45,4 @@ Bu proje yalnızca frontend'dir. Formlar, AI sohbeti ve sayfadaki etkileşimler
 tarayıcıda simüle edilir; veri gönderimi, saklama, gerçek AI/servis bağlantısı
 ve kimlik doğrulama yoktur. Hizmet kategorileri örnektir ve gerçek hizmet
 sağlayıcıları temsil etmez. İletişim bilgileri ve hukuki metinler yayına
-alınmadan önce SanAİ360'a ait gerçek bilgilerle tamamlanmalıdır.
+alınmadan önce SanAİ360'a ait gerçek bilgilerle tamamlanmalıdır.. 
