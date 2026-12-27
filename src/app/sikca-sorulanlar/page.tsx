@@ -15,7 +15,7 @@ export default function FaqPage() {
         eyebrow="Yardım merkezi"
         title="Merak ettikleriniz, açık yanıtlar."
         description="SanAİ360'ın hedeflediği platform deneyimi, hizmet kategorileri ve mevcut demo sınırları hakkında yanıtları inceleyin."
-        image="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=85"
+        image="/SanAi360/images/workshop.svg"
         imageAlt="Modern şehir mimarisi"
       />
       <section className="section-space">

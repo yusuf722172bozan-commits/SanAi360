@@ -15,7 +15,7 @@ export default function ServicesPage() {
         eyebrow="Hizmet kategorileri"
         title="Aracınızın her ihtiyacı için doğru kategori."
         description="SanAİ360'ın tek bir otomotiv deneyiminde buluşturmayı hedeflediği hizmet alanlarını keşfedin."
-        image="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1800&q=85"
+        image="/SanAi360/images/workshop.svg"
         imageAlt="Otomobil servisinde bakım çalışması"
       />
       <section className="section-space">

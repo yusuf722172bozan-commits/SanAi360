@@ -16,7 +16,7 @@ export function LegalDraft({
         eyebrow="Düzenlenebilir hukuki metin taslağı"
         title={title}
         description={description}
-        image="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1800&q=80"
+        image="/SanAi360/images/workshop.svg"
         imageAlt="Hukuki belge ve notlar"
       />
       <section className="section-space">

@@ -19,7 +19,7 @@ export default function PartnerServicesPage() {
         eyebrow="Tamamlayıcı hizmetler"
         title="Aracınız bizdeyken hayatınıza devam edin."
         description="Çekici, oto yıkama ve muayene vale gibi hizmet kategorilerini araç alım ve teslim kolaylığı odağında ele alıyoruz."
-        image="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1800&q=85"
+        image="/SanAi360/images/hero.svg"
         imageAlt="Yol desteği ve taşıma hizmeti aracı"
       />
       <section className="section-space">
@@ -82,7 +82,7 @@ export default function PartnerServicesPage() {
         <div className="container-shell grid items-center gap-12 lg:grid-cols-2">
           <div className="relative min-h-[330px] overflow-hidden border border-white/10">
             <Image
-              src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=1200&q=85"
+              src="/SanAi360/images/workshop.svg"
               alt="Otomobil yıkama hizmeti"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"

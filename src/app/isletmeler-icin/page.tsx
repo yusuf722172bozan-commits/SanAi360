@@ -22,7 +22,7 @@ export default function BusinessesPage() {
         eyebrow="İşletmeler ve servisler için"
         title="İşletmenizi dijital dünyada büyütün."
         description="Müşteri taleplerini, teklifleri ve servis iş akışlarını tek bir dijital deneyimde düzenlemeye yardımcı olacak bir platform yaklaşımı."
-        image="https://images.unsplash.com/photo-1632823471565-1ecdf5c4b221?auto=format&fit=crop&w=1800&q=85"
+        image="/SanAi360/images/workshop.svg"
         imageAlt="Otomobil servis atölyesinde teknik çalışma"
       />
       <section className="section-space">

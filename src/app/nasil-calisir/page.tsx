@@ -26,7 +26,7 @@ export default function HowItWorksPage() {
         eyebrow="Basit ve anlaşılır"
         title="İhtiyacınızdan hizmet geçmişinize, adım adım."
         description="SanAİ360, araç sahiplerinin otomotiv hizmetlerini daha rahat keşfetmesini ve süreçlerini düzenli takip etmesini hedefleyen bir platform deneyimidir."
-        image="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85"
+        image="/SanAi360/images/hero.svg"
         imageAlt="Modern otomobil"
       />
       <section className="section-space">

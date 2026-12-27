@@ -16,7 +16,7 @@ export default function ContactPage() {
         eyebrow="İletişim"
         title="Düşüncelerinizi bizimle paylaşın."
         description="SanAİ360 hakkında merak ettiklerinizi veya önerilerinizi iletin. İletişim formu bu sitede yalnızca frontend demosu olarak çalışır."
-        image="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=85"
+        image="/SanAi360/images/workshop.svg"
         imageAlt="Modern ve sade çalışma alanı"
       />
       <section className="section-space">

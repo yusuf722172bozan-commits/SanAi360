@@ -27,57 +27,49 @@ export const services = [
     title: "Oto servis ve tamir",
     description: "Aracınızın ihtiyaçlarına yönelik servis ve onarım kategorileri.",
     icon: Wrench,
-    image:
-      "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1000&q=85",
+    image: "/SanAi360/images/service.svg",
   },
   {
     title: "Mekanik bakım",
     description: "Periyodik bakım ve mekanik kontroller için hizmet seçenekleri.",
     icon: Gauge,
-    image:
-      "https://images.unsplash.com/photo-1632823471565-1ecdf5c4b221?auto=format&fit=crop&w=1000&q=85",
+    image: "/SanAi360/images/service.svg",
   },
   {
     title: "Elektrik ve elektronik",
     description: "Araç elektroniği ve elektrik sistemi ihtiyaçlarına yönelik kategoriler.",
     icon: Lightbulb,
-    image:
-      "https://images.unsplash.com/photo-1599256872237-5dcc0fbe9668?auto=format&fit=crop&w=1000&q=85",
+    image: "/SanAi360/images/service.svg",
   },
   {
     title: "Kaporta ve boya",
     description: "Kaporta onarımı ve boya işlemleri için hizmet alanları.",
     icon: Paintbrush,
-    image:
-      "https://images.unsplash.com/photo-1635784063387-1b7e8d2f111c?auto=format&fit=crop&w=1000&q=85",
+    image: "/SanAi360/images/service.svg",
   },
   {
     title: "Lastik hizmetleri",
     description: "Lastik değişimi, kontrolü ve ilgili destek hizmetleri.",
     icon: Activity,
-    image:
-      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1000&q=85",
+    image: "/SanAi360/images/service.svg",
   },
   {
     title: "Çekici hizmeti",
     description: "Yolda kalma durumları için çekici hizmeti kategorileri.",
     icon: Truck,
-    image:
-      "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1000&q=85",
+    image: "/SanAi360/images/service.svg",
   },
   {
     title: "Oto yıkama",
     description: "Aracınızın temizliği için farklı yıkama ve bakım seçenekleri.",
     icon: Droplets,
-    image:
-      "https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=1000&q=85",
+    image: "/SanAi360/images/service.svg",
   },
   {
     title: "Muayene vale hizmeti",
     description: "Muayene randevusu sürecinde araç alım ve teslim kolaylığı.",
     icon: CarFront,
-    image:
-      "https://images.unsplash.com/photo-1504215680853-026ed2a45def?auto=format&fit=crop&w=1000&q=85",
+    image: "/SanAi360/images/service.svg",
   },
 ];
 

@@ -10,6 +10,8 @@
   --line: rgba(182, 200, 224, 0.14);
   --cyan: #00c8f0;
   --cyan-bright: #41dafa;
+  --font-dm-sans: "Segoe UI";
+  --font-manrope: "Arial";
 }
 
 @theme inline {

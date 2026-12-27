@@ -15,7 +15,7 @@ export default function AboutPage() {
         eyebrow="SanAİ360 hakkında"
         title="Otomotiv deneyimini yeniden düşünmek."
         description="SanAİ360; araç sahiplerini, servisleri, tamamlayıcı hizmetleri ve yapay zekâ destekli yardımcı deneyimleri bir araya getirmeyi hedefleyen bir platform vizyonudur."
-        image="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85"
+        image="/SanAi360/images/hero.svg"
         imageAlt="Otomotiv teknolojisi ve tasarımını temsil eden araç"
       />
       <section className="section-space">

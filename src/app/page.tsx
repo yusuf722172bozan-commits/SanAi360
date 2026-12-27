@@ -33,7 +33,7 @@ export default function Home() {
     <>
       <section className="relative isolate min-h-[760px] overflow-hidden border-b border-white/[0.06] pt-28 md:min-h-[830px]">
         <Image
-          src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2200&q=90"
+          src="/SanAi360/images/hero.svg"
           alt="Karanlık şehir yolunda modern bir otomobil"
           fill
           priority
@@ -252,7 +252,7 @@ export default function Home() {
         <div className="container-shell grid items-center gap-10 lg:grid-cols-[1fr_1fr]">
           <div className="relative min-h-[340px] overflow-hidden border border-white/10">
             <Image
-              src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=85"
+              src="/SanAi360/images/workshop.svg"
               alt="Otomobil bakım alanında çalışan teknisyen"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"

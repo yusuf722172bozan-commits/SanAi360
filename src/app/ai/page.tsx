@@ -16,7 +16,7 @@ export default function AiPage() {
         eyebrow="SanAİ360 AI"
         title="Aracınızı anlamanın daha akıllı yolu."
         description="Araçla ilgili yaşadığınız durumu anlatın; belirtiler hakkında ön bilgilendirme alın ve ihtiyacınıza uygun hizmet kategorisini keşfedin."
-        image="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1800&q=85"
+        image="/SanAi360/images/hero.svg"
         imageAlt="Otomobil kokpitinin teknolojik görünümü"
       />
       <section className="section-space">
