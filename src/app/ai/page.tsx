@@ -50,7 +50,7 @@ export default function AiPage() {
           <AiDemo />
         </div>
       </section>
-      <section className="border-y border-white/[0.06] bg-[#0b111a] py-20">
+      <section className="border-y border-white/[0.06] bg-[#e6f0ef] py-20">
         <div className="container-shell">
           <SectionHeading
             eyebrow="Sorumlu yapay zekâ"

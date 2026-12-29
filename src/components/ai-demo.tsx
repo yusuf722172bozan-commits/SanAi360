@@ -34,7 +34,7 @@ export function AiDemo() {
   }
 
   return (
-    <section className="overflow-hidden border border-white/10 bg-[#0d1521] shadow-2xl shadow-black/30">
+    <section className="overflow-hidden border border-white/10 bg-[#e8f1f0] shadow-2xl shadow-black/30">
       <div className="flex items-center justify-between border-b border-white/10 px-5 py-4">
         <div className="flex items-center gap-3">
           <span className="grid size-10 place-items-center border border-cyan-300/25 bg-cyan-300/10 text-cyan-200">
@@ -98,7 +98,7 @@ export function AiDemo() {
         <label className="sr-only" htmlFor="ai-message">
           Araçla ilgili sorunuzu yazın
         </label>
-        <div className="flex items-center gap-2 border border-white/10 bg-[#080d15] p-1.5 pl-3 focus-within:border-cyan-200/60">
+        <div className="flex items-center gap-2 border border-white/10 bg-[#dfeceb] p-1.5 pl-3 focus-within:border-cyan-200/60">
           <input
             id="ai-message"
             value={input}

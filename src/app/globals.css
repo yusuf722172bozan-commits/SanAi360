@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --background: #080b12;
-  --surface: #101827;
-  --surface-raised: #131e2f;
-  --foreground: #f6f8fb;
-  --muted: #aab6c5;
-  --subtle: #738195;
-  --line: rgba(182, 200, 224, 0.14);
-  --cyan: #00c8f0;
-  --cyan-bright: #41dafa;
+  --background: #edf4f3;
+  --surface: #f8fbfa;
+  --surface-raised: #ffffff;
+  --foreground: #102c35;
+  --muted: #526b73;
+  --subtle: #71878d;
+  --line: rgba(22, 74, 83, 0.14);
+  --cyan: #00a6c2;
+  --cyan-bright: #007f94;
   --font-dm-sans: "Segoe UI";
   --font-manrope: "Arial";
 }
@@ -32,7 +32,9 @@ html {
 
 body {
   margin: 0;
-  background: var(--background);
+  background:
+    radial-gradient(circle at 78% 8%, rgba(0, 166, 194, 0.09), transparent 24rem),
+    linear-gradient(180deg, #f6faf9 0%, var(--background) 46%, #e6f0ef 100%);
   color: var(--foreground);
   font-family: var(--font-dm-sans), sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -153,13 +155,13 @@ a {
 
 .surface-card {
   border: 1px solid var(--line);
-  background: linear-gradient(145deg, rgba(20, 32, 49, 0.9), rgba(12, 19, 30, 0.94));
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(232, 241, 240, 0.94));
 }
 
 .muted-grid {
   background-image:
-    linear-gradient(rgba(128, 159, 192, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(128, 159, 192, 0.045) 1px, transparent 1px);
+    linear-gradient(rgba(22, 74, 83, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(22, 74, 83, 0.055) 1px, transparent 1px);
   background-size: 58px 58px;
   mask-image: linear-gradient(to bottom, black, transparent 90%);
 }
@@ -168,7 +170,7 @@ a {
   width: 100%;
   border: 1px solid var(--line);
   border-radius: 0.4rem;
-  background: #0b121d;
+  background: #ffffff;
   padding: 0.85rem 0.95rem;
   color: var(--foreground);
   transition: border-color 160ms ease;
@@ -180,7 +182,59 @@ a {
 }
 
 .field-control::placeholder {
-  color: #708096;
+  color: #7a9096;
+}
+
+.text-white {
+  color: #102c35 !important;
+}
+
+.text-slate-100 {
+  color: #1b343b !important;
+}
+
+.text-slate-200 {
+  color: #253f47 !important;
+}
+
+.text-slate-300 {
+  color: #344f57 !important;
+}
+
+.text-slate-400 {
+  color: #435d65 !important;
+}
+
+.text-slate-500 {
+  color: #52666d !important;
+}
+
+.text-slate-600 {
+  color: #61767d !important;
+}
+
+.text-cyan-100,
+.text-cyan-200,
+.text-cyan-300,
+.text-cyan-400 {
+  color: #006b7a !important;
+}
+
+[class~="text-cyan-300/70"] {
+  color: #006b7a !important;
+  opacity: 1;
+}
+
+[class*="border-white"] {
+  border-color: rgba(22, 74, 83, 0.14) !important;
+}
+
+[class*="bg-white"] {
+  background-color: rgba(22, 74, 83, 0.045) !important;
+}
+
+.button-secondary {
+  background: rgba(255, 255, 255, 0.75);
 }
 
 @media (max-width: 640px) {

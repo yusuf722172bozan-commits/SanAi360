@@ -33,7 +33,7 @@ export function LegalDraft({
               </p>
             </div>
           </div>
-          <article className="mt-8 border border-white/10 bg-[#0d1521] p-6 md:p-9">
+          <article className="mt-8 border border-white/10 bg-[#e8f1f0] p-6 md:p-9">
             {topics.map((topic, index) => (
               <section key={topic} className="border-b border-white/[0.08] py-6 first:pt-0 last:border-0 last:pb-0">
                 <p className="text-xs font-semibold tracking-[0.15em] text-cyan-200">BÖLÜM 0{index + 1}</p>

@@ -52,8 +52,8 @@ export function PageHero({
         sizes="100vw"
         className="-z-20 object-cover object-center"
       />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#080b12] via-[#080b12]/95 to-[#080b12]/45" />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#080b12] via-transparent to-[#080b12]/45" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#dfeceb] via-[#dfeceb]/95 to-[#dfeceb]/45" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#dfeceb] via-transparent to-[#dfeceb]/45" />
       <div className="container-shell relative pb-20 md:pb-28">
         <div className="max-w-3xl">
           <Eyebrow>{eyebrow}</Eyebrow>
@@ -113,7 +113,7 @@ export function ServiceCard({
 }) {
   return (
     <Reveal>
-      <article className="group overflow-hidden border border-white/10 bg-[#101827] transition duration-300 hover:-translate-y-1 hover:border-cyan-200/35">
+      <article className="group overflow-hidden border border-white/10 bg-[#f4f8f7] transition duration-300 hover:-translate-y-1 hover:border-cyan-200/35">
         <div className="relative h-52 overflow-hidden">
           <Image
             src={image}
@@ -122,8 +122,8 @@ export function ServiceCard({
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
             className="object-cover transition duration-700 group-hover:scale-[1.04]"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#080b12]/70 via-transparent to-transparent" />
-          <span className="absolute bottom-4 left-5 grid size-10 place-items-center border border-white/20 bg-[#080b12]/75 text-cyan-200 backdrop-blur">
+          <div className="absolute inset-0 bg-gradient-to-t from-[#dfeceb]/70 via-transparent to-transparent" />
+          <span className="absolute bottom-4 left-5 grid size-10 place-items-center border border-white/20 bg-[#dfeceb]/75 text-cyan-200 backdrop-blur">
             <Icon size={19} aria-hidden="true" />
           </span>
         </div>
@@ -155,7 +155,7 @@ export function CallToAction({
 }) {
   return (
     <section className="container-shell pb-20 md:pb-28">
-      <div className="relative overflow-hidden border border-cyan-200/20 bg-[linear-gradient(120deg,#101c2a_0%,#101827_58%,#0b1724_100%)] px-7 py-12 md:px-14 md:py-16">
+      <div className="relative overflow-hidden border border-cyan-200/20 bg-[linear-gradient(120deg,#dcebea_0%,#f4f8f7_58%,#dcebea_100%)] px-7 py-12 md:px-14 md:py-16">
         <div className="absolute -right-20 -top-40 size-96 rounded-full border border-cyan-200/10" />
         <div className="absolute -right-4 -top-24 size-64 rounded-full border border-cyan-200/[0.08]" />
         <div className="relative flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">

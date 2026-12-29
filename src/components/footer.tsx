@@ -10,7 +10,7 @@ const legalLinks = [
 
 export function Footer() {
   return (
-    <footer className="border-t border-white/10 bg-[#070a10]">
+    <footer className="border-t border-white/10 bg-[#dfeceb]">
       <div className="container-shell grid gap-12 py-14 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:gap-10">
         <div className="max-w-sm">
           <Link href="/" className="font-display text-xl font-bold tracking-[-0.06em]">

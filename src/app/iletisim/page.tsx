@@ -56,7 +56,7 @@ export default function ContactPage() {
                 </span>
               </div>
             </div>
-            <div className="relative mt-9 flex min-h-52 items-center justify-center overflow-hidden border border-white/10 bg-[#0b111a]">
+            <div className="relative mt-9 flex min-h-52 items-center justify-center overflow-hidden border border-white/10 bg-[#e6f0ef]">
               <div className="muted-grid absolute inset-0 opacity-70" />
               <div className="relative text-center">
                 <MapPin className="mx-auto text-cyan-200" size={25} aria-hidden="true" />

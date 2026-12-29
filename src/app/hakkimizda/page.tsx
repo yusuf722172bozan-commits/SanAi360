@@ -43,7 +43,7 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
-      <section className="border-y border-white/[0.06] bg-[#0b111a] py-20 md:py-24">
+      <section className="border-y border-white/[0.06] bg-[#e6f0ef] py-20 md:py-24">
         <div className="container-shell">
           <SectionHeading
             eyebrow="Vizyonumuz"

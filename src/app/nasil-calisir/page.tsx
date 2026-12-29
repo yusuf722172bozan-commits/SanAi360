@@ -40,7 +40,7 @@ export default function HowItWorksPage() {
           <ol className="relative mx-auto mt-16 max-w-4xl space-y-4 before:absolute before:bottom-12 before:left-[23px] before:top-12 before:w-px before:bg-gradient-to-b before:from-cyan-300/60 before:via-white/10 before:to-transparent md:space-y-5">
             {process.map((step, index) => (
               <li key={step.title} className="relative grid grid-cols-[48px_1fr] gap-5 md:grid-cols-[64px_1fr] md:gap-8">
-                <span className="relative z-10 grid size-12 place-items-center border border-cyan-200/30 bg-[#0b111a] text-cyan-200 md:size-13">
+                <span className="relative z-10 grid size-12 place-items-center border border-cyan-200/30 bg-[#e6f0ef] text-cyan-200 md:size-13">
                   <step.icon size={19} aria-hidden="true" />
                 </span>
                 <article className="surface-card flex flex-col gap-4 p-5 sm:flex-row sm:items-center sm:justify-between md:p-7">
@@ -60,7 +60,7 @@ export default function HowItWorksPage() {
           </p>
         </div>
       </section>
-      <section className="border-y border-white/[0.06] bg-[#0b111a] py-16">
+      <section className="border-y border-white/[0.06] bg-[#e6f0ef] py-16">
         <div className="container-shell flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
           <div>
             <h2 className="font-display text-2xl font-semibold tracking-tight">Önce hizmet kategorilerini keşfedin.</h2>

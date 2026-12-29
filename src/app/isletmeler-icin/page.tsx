@@ -42,7 +42,7 @@ export default function BusinessesPage() {
           </div>
         </div>
       </section>
-      <section className="border-y border-white/[0.06] bg-[#0b111a] py-20">
+      <section className="border-y border-white/[0.06] bg-[#e6f0ef] py-20">
         <div className="container-shell grid items-start gap-12 lg:grid-cols-[0.8fr_1.2fr]">
           <div className="lg:sticky lg:top-28">
             <Eyebrow>İşletme başvurusu</Eyebrow>

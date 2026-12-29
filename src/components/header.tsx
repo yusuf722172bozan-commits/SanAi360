@@ -26,8 +26,8 @@ export function Header() {
     <header
       className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-300 ${
         scrolled || menuOpen
-          ? "border-white/10 bg-[#080b12]/95 shadow-lg shadow-black/10 backdrop-blur-xl"
-          : "border-transparent bg-[#080b12]/65 backdrop-blur-md"
+          ? "border-white/10 bg-[#dfeceb]/95 shadow-lg shadow-black/10 backdrop-blur-xl"
+          : "border-transparent bg-[#dfeceb]/65 backdrop-blur-md"
       }`}
     >
       <div className="container-shell flex h-[76px] items-center justify-between gap-6">
@@ -86,7 +86,7 @@ export function Header() {
         <nav
           id="mobile-navigation"
           aria-label="Mobil navigasyon"
-          className="border-t border-white/10 bg-[#080b12] px-6 pb-6 pt-3 xl:hidden"
+          className="border-t border-white/10 bg-[#dfeceb] px-6 pb-6 pt-3 xl:hidden"
         >
           <div className="mx-auto flex max-w-[1200px] flex-col">
             {navigation.map((item) => (

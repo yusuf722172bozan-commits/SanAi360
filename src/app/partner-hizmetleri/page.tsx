@@ -31,7 +31,7 @@ export default function PartnerServicesPage() {
           />
           <div className="mt-12 grid gap-5 md:grid-cols-3">
             {serviceImages.map((service) => (
-              <article key={service.title} className="group overflow-hidden border border-white/10 bg-[#101827]">
+              <article key={service.title} className="group overflow-hidden border border-white/10 bg-[#f4f8f7]">
                 <div className="relative h-56 overflow-hidden">
                   <Image
                     src={service.image}
@@ -40,7 +40,7 @@ export default function PartnerServicesPage() {
                     sizes="(max-width: 768px) 100vw, 33vw"
                     className="object-cover transition duration-700 group-hover:scale-[1.04]"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#080b12]/70 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#dfeceb]/70 to-transparent" />
                 </div>
                 <div className="p-6">
                   <span className="grid size-10 place-items-center border border-cyan-200/20 bg-cyan-200/[0.07] text-cyan-200">
@@ -54,7 +54,7 @@ export default function PartnerServicesPage() {
           </div>
         </div>
       </section>
-      <section className="border-y border-white/[0.06] bg-[#0b111a] py-20 md:py-24">
+      <section className="border-y border-white/[0.06] bg-[#e6f0ef] py-20 md:py-24">
         <div className="container-shell">
           <SectionHeading
             eyebrow="Açık ve anlaşılır süreç"
